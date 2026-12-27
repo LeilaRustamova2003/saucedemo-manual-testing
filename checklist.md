@@ -1,0 +1,26 @@
+# Checklist: SauceDemo
+
+## Login
+
+| № | Yoxlama | Status |
+|---|---------|--------|
+| 1 | Düzgün username (standard_user) və parol ilə login olunur | Pass |
+| 2 | Düzgün username və yanlış parol ilə login olunmur, xəta mesajı çıxır | Pass |
+| 3 | Yanlış username və düzgün parol ilə login olunmur, xəta mesajı çıxır | Pass |
+| 4 | Hər iki sahə boş olduqda "Epic sadface: Username is required" çıxır | Pass |
+| 5 | Username yazılıb, parol boş olduqda "Epic sadface: Password is required" çıxır | Pass |
+| 6 | Username boş, parol yazıldıqda "Epic sadface: Username is required" çıxır | Pass |
+| 7 | locked_out_user ilə login olunmur, bloklanma mesajı çıxır | Pass |
+
+## Məhsullar
+
+| № | Yoxlama | Status |
+|---|---------|--------|
+| 1 | Login-dən sonra 6 məhsul görünür | Pass |
+| 2 | Hər məhsulun şəkli, adı, təsviri və qiyməti var | Pass |
+| 3 | "Add to cart" edilən məhsul səbətə əlavə olunur | Pass |
+| 4 | "Remove" edilən məhsul səbətdən silinir | Pass |
+| 5 | "Name (Z to A)" seçildikdə məhsullar Z-dən A-ya sıralanır | Pass |
+| 6 | Məhsul səhifəsindən geri qayıtdıqda seçilmiş sıralama (ad və qiymət) qalır | Fail (BUG-001) |
+| 7 | "Price (low to high)" seçildikdə ucuzdan bahaya sıralanır | Pass |
+| 8 | "Price (high to low)" seçildikdə bahadan ucuza sıralanır | Pass |
