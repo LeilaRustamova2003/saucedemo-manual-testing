@@ -58,3 +58,15 @@
 |---|---------|--------|
 | 1 | "Logout" etdikdə login səhifəsinə qayıdır | Pass |
 | 2 | Logout-dan sonra brauzerin "Back" düyməsi ilə məhsullar səhifəsinə qayıtmaq olmur | Pass |
+
+## problem_user
+
+| № | Yoxlama | Status |
+|---|---------|--------|
+| 1 | Hər istifadəçinin səbəti yalnız özünə görünür | Fail (BUG-004) |
+| 2 | Məhsul siyahısında şəkillər düzgündür | Fail (BUG-005) |
+| 3 | Kliklənən məhsulun səhifəsi açılır | Fail (BUG-006) |
+| 4 | Məhsul səhifəsində 6 məhsulun şəkli siyahıdakı ilə eynidir | Fail (BUG-007) |
+| 5 | 6 məhsulun hamısında "Add to cart" və "Remove" işləyir | Fail (BUG-008) |
+| 6 | 4 sıralama variantının hər biri məhsulları düzgün sıralayır | Fail (BUG-009) |
+| 7 | Checkout sahələri yazılan mətni düzgün saxlayır | Fail (BUG-010) |
