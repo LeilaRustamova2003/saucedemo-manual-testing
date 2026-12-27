@@ -16,6 +16,7 @@
 - [Checklist](checklist.md)
 - [Bug Reports](bug-reports/)
 - [Test Cases](test-cases.md)
+- [Test Summary Report](test-summary.md)
 
 ## Test mühiti
 
