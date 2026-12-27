@@ -11,6 +11,7 @@
 | 5 | Username yazılıb, parol boş olduqda "Epic sadface: Password is required" çıxır | Pass |
 | 6 | Username boş, parol yazıldıqda "Epic sadface: Username is required" çıxır | Pass |
 | 7 | locked_out_user ilə login olunmur, bloklanma mesajı çıxır | Pass |
+| 8 | problem_user ilə login olunur | Pass |
 
 ## Məhsullar
 
