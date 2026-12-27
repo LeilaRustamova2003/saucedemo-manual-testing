@@ -50,3 +50,10 @@
 | 7 | Overview səhifəsində "Cancel" məhsullar səhifəsinə qaytarır | Pass |
 | 8 | Overview səhifəsində Item total məhsulların qiymətlərinin cəminə bərabərdir | Pass |
 | 9 | "Finish"-dən sonra təsdiq mesajı və səbətin boşalması | Pass |
+
+## Logout
+
+| № | Yoxlama | Status |
+|---|---------|--------|
+| 1 | "Logout" etdikdə login səhifəsinə qayıdır | Pass |
+| 2 | Logout-dan sonra brauzerin "Back" düyməsi ilə məhsullar səhifəsinə qayıtmaq olmur | Pass |
