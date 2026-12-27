@@ -24,3 +24,15 @@
 | 6 | Məhsul səhifəsindən geri qayıtdıqda seçilmiş sıralama (ad və qiymət) qalır | Fail (BUG-001) |
 | 7 | "Price (low to high)" seçildikdə ucuzdan bahaya sıralanır | Pass |
 | 8 | "Price (high to low)" seçildikdə bahadan ucuza sıralanır | Pass |
+
+## Səbət
+
+| № | Yoxlama | Status |
+|---|---------|--------|
+| 1 | Məhsul əlavə etdikdə səbət ikonundakı rəqəm artır | Pass |
+| 2 | Səbətdəki ad və qiymət məhsul siyahısı ilə eynidir | Pass |
+| 3 | Səbətdə "Remove" düyməsinə klik etdikdə, məhsul silinir səbət ikonundakı rəqəm azalır | Pass |
+| 4 | "Continue Shopping" düyməsinə basdıqda məhsul səhifəsinə qayıdır | Pass |
+| 5 | F5 basandan sonra səbət qalır | Pass |
+| 6 | logout edib yenidən girəndə sebetdekiler qalır | Pass |
+| 7 | Boş səbətlə Checkout etmək mümkün deyil | Fail (BUG-002) |
