@@ -36,3 +36,17 @@
 | 5 | F5 basandan sonra səbət qalır | Pass |
 | 6 | logout edib yenidən girəndə sebetdekiler qalır | Pass |
 | 7 | Boş səbətlə Checkout etmək mümkün deyil | Fail (BUG-002) |
+
+## Checkout
+
+| № | Yoxlama | Status |
+|---|---------|--------|
+| 1 | Bütün sahələr doldurulduqda "Continue" növbəti səhifəyə keçir | Pass |
+| 2 | First Name boş olduqda xəta mesajı çıxır | Pass |
+| 3 | Last Name boş olduqda xəta mesajı çıxır | Pass |
+| 4 | Zip boş olduqda xəta mesajı çıxır | Pass |
+| 5 | Ad, soyad və Zip sahələri yanlış formatı qəbul etmir | Fail (BUG-003) |
+| 6 | Your Information səhifəsində "Cancel" səbətə qaytarır | Pass |
+| 7 | Overview səhifəsində "Cancel" məhsullar səhifəsinə qaytarır | Pass |
+| 8 | Overview səhifəsində Item total məhsulların qiymətlərinin cəminə bərabərdir | Pass |
+| 9 | "Finish"-dən sonra təsdiq mesajı və səbətin boşalması | Pass |
